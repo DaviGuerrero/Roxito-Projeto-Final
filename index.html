@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#290D38">
+  <link rel="icon" href="assets/logo-roxito.jpg" type="image/jpeg">
+  <meta name="description" content="ROXITO: açaí na garrafa para deixar seu dia mais gostoso. Conheça os sabores e monte seu pedido.">
+  <meta property="og:title" content="ROXITO | Açaí na garrafa">
+  <meta property="og:description" content="Conheça os dez sabores e monte seu pedido ROXITO.">
+  <meta property="og:type" content="website">
+  <title>ROXITO | Açaí na garrafa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="announcement">SEU MOMENTO FAVORITO TEM GOSTO DE AÇAÍ 💜</div>
+  <header class="site-header">
+    <a class="logo" href="#inicio" aria-label="ROXITO, página inicial"><img src="assets/logo-roxito.jpg" alt="ROXITO — Açaí na garrafa" width="590" height="341" decoding="async"></a>
+    <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav id="main-navigation" class="navigation" aria-label="Navegação principal">
+      <a href="#sabores">Sabores</a>
+      <a href="#pedido">Pedido inteligente</a>
+      <a href="#como-pedir">Como pedir</a>
+      <a href="#combos">Combos</a>
+      <a class="nav-order" href="#pedido">Meu pedido <span id="navCartCount" class="cart-badge" aria-label="0 unidades">0</span></a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero section-wrap" id="inicio">
+      <div class="rox-decor" aria-hidden="true"><span class="berry"></span><span class="berry"></span><span class="leaf"></span><span class="spark">✦</span></div>
+      <div class="hero-copy reveal">
+        <span class="eyebrow"><span class="eyebrow-line"></span> AÇAÍ NA GARRAFA</span>
+        <h1>Seu dia merece<br>um toque de <em>roxinho.</em></h1>
+        <p class="hero-description">A praticidade que acompanha sua rotina e o sabor que transforma qualquer pausa em um momento especial.</p>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#sabores">Explorar sabores <span>↓</span></a>
+          <a class="button button-quiet" href="#pedido">Quero pedir <span>↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-star">✳</span><span>Escolha seu sabor. A ROXITO cuida do resto.</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-photo"><img src="assets/hero-acai.jpg" alt="Dez garrafas de açaí ROXITO" width="1536" height="510" decoding="async" fetchpriority="high"></div>
+        <div class="floating-card"><span class="floating-icon">♥</span><span><strong>Feito para sua pausa</strong><small>Um sabor que dá vontade de repetir</small></span></div>
+        <span class="hero-stamp">ROXITO<br><small>GOOD VIBES</small></span>
+      </div>
+    </section>
+
+    <section class="flavor-section section-wrap" id="sabores">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">ESCOLHA O SEU FAVORITO</span><h2>Tem um sabor<br>esperando por você<span class="purple-dot">.</span></h2></div>
+        <p>Conheça nossos dez sabores e escolha seu favorito. Consulte a disponibilidade antes de pedir.</p>
+      </div>
+      <div class="flavor-grid">
+<article class="flavor-card reveal"><div class="flavor-image"><img src="assets/tradicional.jpg" alt="Garrafa Roxito Tradicional de 400 ml" loading="lazy" width="170" height="470" decoding="async"><span class="flavor-number">01</span></div><div class="flavor-info"><div><h3>Roxito Tradicional</h3><p>A partir de <strong>R$ 13,00</strong></p><small>250 ml · 400 ml · 500 ml</small></div><button type="button" class="add-flavor" data-flavor="Roxito Tradicional" aria-label="Selecionar Roxito Tradicional">+</button></div></article>
+<article class="flavor-card reveal"><div class="flavor-image"><img src="assets/maracuja.jpg" alt="Garrafa Roxito Maracujá de 400 ml" loading="lazy" width="159" height="470" decoding="async"><span class="flavor-number">02</span></div><div class="flavor-info"><div><h3>Roxito Maracujá</h3><p>A partir de <strong>R$ 15,00</strong></p><small>250 ml · 400 ml · 500 ml</small></div><button type="button" class="add-flavor" data-flavor="Roxito Maracujá" aria-label="Selecionar Roxito Maracujá">+</button></div></article>
+<article class="flavor-card reveal"><div class="flavor-image"><img src="assets/chocolate.jpg" alt="Garrafa Roxito Nutella de 400 ml" loading="lazy" width="151" height="470" decoding="async"><span class="flavor-number">03</span></div><div class="flavor-info"><div><h3>Roxito Nutella</h3><p>A partir de <strong>R$ 17,00</strong></p><small>250 ml · 400 ml · 500 ml</small></div><button type="button" class="add-flavor" data-flavor="Roxito Nutella" aria-label="Selecionar Roxito Nutella">+</button></div></article>
+<article class="flavor-card reveal"><div class="flavor-image"><img src="assets/morango.jpg" alt="Garrafa Roxito Morango de 400 ml" loading="lazy" width="152" height="470" decoding="async"><span class="flavor-number">04</span></div><div class="flavor-info"><div><h3>Roxito Morango</h3><p>A partir de <strong>R$ 15,00</strong></p><small>250 ml · 400 ml · 500 ml</small></div><button type="button" class="add-flavor" data-flavor="Roxito Morango" aria-label="Selecionar Roxito Morango">+</button></div></article>
+<article class="flavor-card reveal"><div class="flavor-image"><img src="assets/banana.jpg" alt="Garrafa Roxito Banana de 400 ml" loading="lazy" width="154" height="470" decoding="async"><span class="flavor-number">05</span></div><div class="flavor-info"><div><h3>Roxito Banana</h3><p>A partir de <strong>R$ 14,00</strong></p><small>250 ml · 400 ml · 500 ml</small></div><button type="button" class="add-flavor" data-flavor="Roxito Banana" aria-label="Selecionar Roxito Banana">+</button></div></article>
+<article class="flavor-card reveal"><div class="flavor-image"><img src="assets/pacoca.jpg" alt="Garrafa Roxito Paçoca de 400 ml" loading="lazy" width="150" height="470" decoding="async"><span class="flavor-number">06</span></div><div class="flavor-info"><div><h3>Roxito Paçoca</h3><p>A partir de <strong>R$ 15,00</strong></p><small>250 ml · 400 ml · 500 ml</small></div><button type="button" class="add-flavor" data-flavor="Roxito Paçoca" aria-label="Selecionar Roxito Paçoca">+</button></div></article>
+<article class="flavor-card reveal"><div class="flavor-image"><img src="assets/ninho.jpg" alt="Garrafa Roxito Ninho de 400 ml" loading="lazy" width="151" height="470" decoding="async"><span class="flavor-number">07</span></div><div class="flavor-info"><div><h3>Roxito Ninho</h3><p>A partir de <strong>R$ 16,00</strong></p><small>250 ml · 400 ml · 500 ml</small></div><button type="button" class="add-flavor" data-flavor="Roxito Ninho" aria-label="Selecionar Roxito Ninho">+</button></div></article>
+<article class="flavor-card reveal"><div class="flavor-image"><img src="assets/cookies.jpg" alt="Garrafa Roxito Cookies de 400 ml" loading="lazy" width="150" height="470" decoding="async"><span class="flavor-number">08</span></div><div class="flavor-info"><div><h3>Roxito Cookies</h3><p>A partir de <strong>R$ 16,00</strong></p><small>250 ml · 400 ml · 500 ml</small></div><button type="button" class="add-flavor" data-flavor="Roxito Cookies" aria-label="Selecionar Roxito Cookies">+</button></div></article>
+<article class="flavor-card reveal"><div class="flavor-image"><img src="assets/especial.jpg" alt="Garrafa Roxito Especial de 400 ml" loading="lazy" width="152" height="470" decoding="async"><span class="flavor-number">09</span></div><div class="flavor-info"><div><h3>Roxito Especial</h3><p>A partir de <strong>R$ 19,00</strong></p><small>250 ml · 400 ml · 500 ml</small></div><button type="button" class="add-flavor" data-flavor="Roxito Especial" aria-label="Selecionar Roxito Especial">+</button></div></article>
+<article class="flavor-card reveal"><div class="flavor-image"><img src="assets/pistache.jpg" alt="Garrafa de Roxito Pistache" loading="lazy" width="630" height="1100" decoding="async"><span class="flavor-number">10</span></div><div class="flavor-info"><div><h3>Roxito Pistache</h3><p>A partir de <strong>R$ 19,00</strong></p><small>250 ml · 400 ml · 500 ml</small></div><button type="button" class="add-flavor" data-flavor="Roxito Pistache" aria-label="Selecionar Roxito Pistache">+</button></div></article>
+</div>
+      <p class="small-disclaimer">Imagens ilustrativas dos produtos. Imagens das garrafas de 400 ml. Consulte a disponibilidade com a loja.</p>
+    </section>
+
+<section class="section-wrap pricing-section" id="precos"><div class="section-heading"><div><span class="eyebrow">DO SEU JEITO</span><h2>Nossos tamanhos<span class="purple-dot">.</span></h2></div><p>Escolha a medida ideal para seu momento.</p></div><div class="size-grid"><article class="size-card"><h3>Mini ROXITO</h3><strong>250 ml</strong><p>Ideal para experimentar.</p></article><article class="size-card"><h3>ROXITO Clássico</h3><strong>400 ml</strong><p>Uma opção para o dia a dia.</p></article><article class="size-card"><h3>ROXITO Max</h3><strong>500 ml</strong><p>Para quem quer aproveitar mais.</p></article></div></section>
+    <section class="order-section" id="pedido">
+      <div class="section-wrap order-layout">
+        <div class="order-copy reveal"><span class="eyebrow eyebrow-light">BORA DE ROXITO?</span><h2>Monte seu<br>pedido inteligente.</h2><p>Escolha seus sabores, confira o carrinho e finalize pelo WhatsApp da ROXITO.</p><div class="order-tip">💜 <span>Confira o valor dos produtos. Disponibilidade e entrega devem ser confirmadas com a loja.</span></div></div>
+        <form class="order-form reveal" id="orderForm">
+          <label for="flavor">Escolha o sabor</label>
+          <select id="flavor" name="flavor" required><option>Roxito Tradicional</option><option>Roxito Maracujá</option><option>Roxito Nutella</option><option>Roxito Morango</option><option>Roxito Banana</option><option>Roxito Paçoca</option><option>Roxito Ninho</option><option>Roxito Cookies</option><option>Roxito Especial</option><option>Roxito Pistache</option></select>
+          <div class="form-row"><div><label for="size">Tamanho</label><select id="size" name="size" required><option value="250">Mini ROXITO — 250 ml</option><option value="400">ROXITO Clássico — 400 ml</option><option value="500">ROXITO Max — 500 ml</option></select></div><div><label for="quantity">Quantidade</label><div class="quantity-control"><button type="button" id="minusQty" aria-label="Diminuir quantidade">−</button><input id="quantity" name="quantity" type="number" min="1" max="30" value="1" required><button type="button" id="plusQty" aria-label="Aumentar quantidade">+</button></div></div></div>
+          <div class="order-product"><img id="orderImage" src="assets/tradicional.jpg" alt="Garrafa do sabor selecionado" width="170" height="470" decoding="async"><div><span class="eyebrow">SUA ESCOLHA</span><h3 id="orderFlavor">Roxito Tradicional</h3><p id="orderSize">250 ml</p></div></div><div id="pricePreview" class="price-preview" aria-live="polite"><div>Valor unitário <strong id="unitPrice">R$ 13,00</strong></div><div>Subtotal da escolha <strong id="totalPrice">R$ 13,00</strong></div></div><button class="button button-primary form-submit" type="button" id="addCart">+ Adicionar ao pedido</button><p class="form-feedback" id="formFeedback" role="status" aria-live="polite">Adicione seus sabores e finalize o pedido.</p><section class="cart-panel" aria-labelledby="cartTitle"><h3 id="cartTitle">Meu pedido <span id="cartCount">(0)</span></h3><div id="cartItems"></div><div class="cart-total">Total do pedido <strong id="cartTotal" aria-live="polite">R$ 0,00</strong></div></section><label for="notes">Observações <span>(opcional)</span></label><textarea id="notes" name="notes" maxlength="500" rows="3" placeholder="Ex.: observações sobre meu pedido"></textarea>
+          <button class="button button-primary form-submit" type="submit">Finalizar pedido <span>↗</span></button>
+          
+          
+        </form>
+      </div>
+    </section>
+    <section class="how-section" id="como-pedir">
+      <div class="section-wrap how-inner">
+        <div class="how-intro reveal"><span class="eyebrow eyebrow-light">SEM COMPLICAÇÃO</span><h2>Seu açaí.<br>Do seu jeito.</h2><p>Montar seu pedido é simples. Escolha o sabor, informe os detalhes e envie sua seleção.</p><a class="button button-light" href="#pedido">Montar meu pedido <span>↗</span></a></div>
+        <div class="steps">
+          <article class="step reveal"><span>01</span><div><h3>Escolha o sabor</h3><p>Combine quantos sabores ROXITO quiser.</p></div><b>✳</b></article>
+          <article class="step reveal"><span>02</span><div><h3>Defina os detalhes</h3><p>Escolha tamanho e quantidade e adicione cada produto ao pedido.</p></div><b>＋</b></article>
+          <article class="step reveal"><span>03</span><div><h3>Envie seu pedido</h3><p>Confira o resumo, preencha seus dados e envie o pedido à ROXITO.</p></div><b>↗</b></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="combos-section section-wrap" id="combos">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">BONS MOMENTOS EM DOBRO</span><h2>Compartilhar fica<br>ainda mais gostoso<span class="purple-dot">.</span></h2></div>
+        <p>Os combos são uma ideia para reunir seus sabores favoritos. Consulte as opções e condições disponíveis.</p>
+      </div>
+      <div class="combo-grid">
+        <article class="combo-card combo-main reveal"><img src="assets/combo-classicos.jpg" alt="Seleção de garrafas de açaí" width="810" height="905" decoding="async" loading="lazy"><div class="combo-overlay"><span>PARA EXPERIMENTAR</span><h3>Seu trio<br>favorito</h3><p>Combine sabores e descubra sua próxima escolha.</p><a href="#pedido" class="text-link">Montar pedido <span>↗</span></a></div></article>
+        <article class="combo-card combo-secondary reveal"><img src="assets/combo-variedades.jpg" alt="Variedade de garrafas de açaí" width="1536" height="510" decoding="async" loading="lazy"><div class="combo-caption"><span>MAIS SABOR, MAIS MOMENTOS</span><h3>Um mix de delícias.</h3></div></article>
+      </div>
+    </section>
+
+    <section class="why-section section-wrap" id="sobre">
+      <div class="why-art reveal"><div class="why-circle"><img src="assets/logo-roxito.jpg" alt="Logo ROXITO" width="590" height="341" decoding="async"></div><div class="why-tag">AÇAÍ<br>NA GARRAFA</div></div>
+      <div class="why-copy reveal"><span class="eyebrow">POR QUE ROXITO?</span><h2>Pequenos momentos,<br>grandes <em>vontades.</em></h2><p>A ROXITO nasceu da ideia de deixar o açaí mais prático para acompanhar diferentes momentos do dia. Uma garrafa, seu sabor preferido e uma pausa do seu jeito.</p>
+        <div class="benefits"><div><span>✳</span><p><strong>Praticidade</strong><small>Seu açaí em formato de garrafa.</small></p></div><div><span>♥</span><p><strong>Variedade</strong><small>Opções para diferentes gostos.</small></p></div><div><span>☻</span><p><strong>Seu momento</strong><small>Uma pausa gostosa na rotina.</small></p></div></div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="footer rox-footer"><div class="section-wrap"><a class="footer-brand" href="index.html#inicio">ROXITO<span>.</span></a><div class="footer-columns"><section><h3>ATENDIMENTO</h3><a href="https://wa.me/5511987414743">☎ (11) 98741-4743</a><p>Consulte nossos horários pelo WhatsApp.</p></section><section><h3>AJUDA</h3><a href="https://wa.me/5511987414743?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20sobre%20entregas.">Entrega e prazos ↗</a><a href="https://wa.me/5511987414743">Dúvidas sobre pedidos ↗</a></section><section><h3>EXPLORE</h3><a href="index.html#sabores">Nossos sabores</a><a href="index.html#pedido">Meu pedido</a><a href="index.html#sobre">Sobre a ROXITO</a></section><section><h3>FALE COM A GENTE</h3><a class="footer-social" href="https://wa.me/5511987414743">WhatsApp <span>↗</span></a></section></div><div class="footer-payment"><div><strong>FORMAS DE PAGAMENTO</strong><p>Confirme as condições com o atendimento.</p></div><div class="pay-badges"><span>PIX</span><span>Cartão</span><span>Dinheiro</span></div></div><small>© <span id="year"></span> ROXITO. Todos os direitos reservados.</small></div></footer><a class="wa-float" href="https://wa.me/5511987414743" target="_blank" rel="noopener noreferrer" aria-label="Fale com a ROXITO pelo WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.3 19.4L3 29l6.8-1.7A13 13 0 1 0 16 3zm0 2.4a10.6 10.6 0 1 1-5.5 19.7l-.5-.3-3.6.9.9-3.5-.3-.5A10.6 10.6 0 0 1 16 5.4zm-4.2 5c-.3 0-.7.1-1 .5-.4.4-1.2 1.2-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.3 3.6 5.7 4.9 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.2-.4-.3-.8-.5l-2.4-1.2c-.4-.1-.7-.2-1 .2l-1 1.2c-.2.3-.5.3-.9.1-2.3-1-3.6-2.3-4.4-3.8-.2-.4 0-.6.2-.8l.7-.8c.2-.3.2-.5.1-.8l-1.1-2.5c-.2-.5-.5-.5-.7-.5z"/></svg></a>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="catalog.js"></script>
+  <script defer src="script.js"></script>
+</body>
+</html>
